@@ -1,4 +1,4 @@
-namespace SalesWebMvc.Models;
+namespace SalesWebMvc.Models.ViewsModel;
 
 public class ErrorViewModel
 {
